@@ -7,6 +7,8 @@ This is the official repository for the paper:
 >
 > \*Equal contribution. †Project lead. <sup>#</sup>Corresponding author.
 >
+> ***NeurIPS 2026 Reviewed (5/5/4/3 - A/A/WA/WR)***
+>
 > ### [Paper](https://arxiv.org/abs/2606.15142) | [Website](https://aigeeksgroup.github.io/MotionVLA/) | [Model](https://huggingface.co/AIGeeksGroup/MotionVLA)
 
 > [!NOTE]
